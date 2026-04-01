@@ -41,7 +41,7 @@ const Dog = () => {
     sampleMatCap,
     branchNormalMap,
     branchMap
-  ] = (useTexture(['/public/dog_normals.jpg', '/public/mat-cap/mat-2.png', '/public/branches_normals.jpg', '/public/branches_diffuse.jpg']))
+  ] = (useTexture(['/dog_normals.jpg', '/mat-cap/mat-2.png', '/branches_normals.jpg', '/branches_diffuse.jpg']))
   .map(texture=>{
     texture.flipY = false
     texture.colorSpace = THREE.SRGBColorSpace
@@ -52,26 +52,26 @@ const Dog = () => {
     mat1, mat2, mat3, mat4, mat5, mat6, mat7, mat8, mat9, mat10,
     mat11, mat12, mat13, mat14, mat15, mat16, mat17, mat18, mat19, mat20
   ] = (useTexture([
-    "../../public/mat-cap/mat-1.png",
-    "../../public/mat-cap/mat-2.png",
-    "../../public/mat-cap/mat-3.png",
-    "../../public/mat-cap/mat-4.png",
-    "../../public/mat-cap/mat-5.png",
-    "../../public/mat-cap/mat-6.png",
-    "../../public/mat-cap/mat-7.png",
-    "../../public/mat-cap/mat-8.png",
-    "../../public/mat-cap/mat-9.png",
-    "../../public/mat-cap/mat-10.png",
-    "../../public/mat-cap/mat-11.png",
-    "../../public/mat-cap/mat-12.png",
-    "../../public/mat-cap/mat-13.png",
-    "../../public/mat-cap/mat-14.png",
-    "../../public/mat-cap/mat-15.png",
-    "../../public/mat-cap/mat-16.png",
-    "../../public/mat-cap/mat-17.png",
-    "../../public/mat-cap/mat-18.png",
-    "../../public/mat-cap/mat-19.png",
-    "../../public/mat-cap/mat-20.png",
+    "/mat-cap/mat-1.png",
+    "/mat-cap/mat-2.png",
+    "/mat-cap/mat-3.png",
+    "/mat-cap/mat-4.png",
+    "/mat-cap/mat-5.png",
+    "/mat-cap/mat-6.png",
+    "/mat-cap/mat-7.png",
+    "/mat-cap/mat-8.png",
+    "/mat-cap/mat-9.png",
+    "/mat-cap/mat-10.png",
+    "/mat-cap/mat-11.png",
+    "/mat-cap/mat-12.png",
+    "/mat-cap/mat-13.png",
+    "/mat-cap/mat-14.png",
+    "/mat-cap/mat-15.png",
+    "/mat-cap/mat-16.png",
+    "/mat-cap/mat-17.png",
+    "/mat-cap/mat-18.png",
+    "/mat-cap/mat-19.png",
+    "/mat-cap/mat-20.png",
   ]))
   .map(texture=>{
     texture.flipY = false

@@ -33,13 +33,13 @@ const App = () => {
     <>
       <main>
         <div className="images">
-          <img id="tomorrowland" src="../public/Tomorrowland.png" alt="" />
-          <img id="navy-pier" src="../public/navy-pier.png" alt="" />
-          <img id="chicago" src="../public/chicago.png" alt="" />
-          <img id="louise" src="../public/louise.png" alt="" />
-          <img id="kikk" src="../public/kikk.png" alt="" />
-          <img id="opera" src="../public/opera.png" alt="" />
-          <img id="kennedy" src="../public/kennedy.png" alt="" />
+          <img id="tomorrowland" src="/Tomorrowland.png" alt="" />
+          <img id="navy-pier" src="/navy-pier.png" alt="" />
+          <img id="chicago" src="/chicago.png" alt="" />
+          <img id="louise" src="/louise.png" alt="" />
+          <img id="kikk" src="/kikk.png" alt="" />
+          <img id="opera" src="/opera.png" alt="" />
+          <img id="kennedy" src="/kennedy.png" alt="" />
         </div>
         <Canvas
           id="canvas-elem"
